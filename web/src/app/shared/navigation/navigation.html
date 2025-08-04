@@ -1,1 +1,20 @@
-<p>navigation works!</p>
+<nav class="hidden lg:block h-full bg-slate-700">
+  <ul class="list-none">
+    <li class="nav-item">
+      <a
+        [routerLink]="['/']"
+        [routerLinkActive]="'active'"
+        [routerLinkActiveOptions]="{ exact: true }"
+        >Accueil</a
+      >
+    </li>
+    <li class="nav-item">
+      <a
+        [routerLink]="['/']"
+        [routerLinkActive]="'active'"
+        [routerLinkActiveOptions]="{ exact: true }"
+        >Se déconnecter</a
+      >
+    </li>
+  </ul>
+</nav>
