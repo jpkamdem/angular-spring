@@ -1,0 +1,7 @@
+node_modules
+.vscode
+angular.json
+package.json
+package-lock.json
+README.md
+.postcssrc.json
