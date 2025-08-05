@@ -2,12 +2,7 @@
   <form [formGroup]="signUpForm" (submit)="triggerSubmit(); signUpForm.reset()">
     <label for="username">
       Nom d'utilisateur
-      <input
-        type="text"
-        name="username"
-        id="username"
-        formControlName="username"
-      />
+      <input type="text" name="username" id="username" formControlName="username" />
     </label>
     <label for="email">
       Adresse mail
@@ -15,12 +10,7 @@
     </label>
     <label for="password">
       Mot de passe
-      <input
-        type="text"
-        name="password"
-        id="password"
-        formControlName="password"
-      />
+      <input type="text" name="password" id="password" formControlName="password" />
     </label>
     <div class="form-btn-container">
       <a [routerLink]="['/login']" class="already">Déjà inscrit(e) ?</a>

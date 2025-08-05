@@ -1,10 +1,5 @@
 import { Component, output } from '@angular/core';
-import {
-  ReactiveFormsModule,
-  FormGroup,
-  FormControl,
-  Validators,
-} from '@angular/forms';
+import { ReactiveFormsModule, FormGroup, FormControl, Validators } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 
 @Component({
@@ -27,11 +22,7 @@ export class LoginForm {
     }),
     password: new FormControl('', {
       nonNullable: true,
-      validators: [
-        Validators.required,
-        Validators.minLength(15),
-        Validators.maxLength(150),
-      ],
+      validators: [Validators.required, Validators.minLength(15), Validators.maxLength(150)],
       updateOn: 'change',
     }),
   });
