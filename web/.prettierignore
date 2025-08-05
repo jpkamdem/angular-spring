@@ -1,7 +1,8 @@
-node_modules
-.vscode
+.vscode/
+.angular/
+node_modules/
+.postcssrc.json
 angular.json
 package.json
 package-lock.json
 README.md
-.postcssrc.json
