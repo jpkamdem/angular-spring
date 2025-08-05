@@ -16,7 +16,7 @@
 
 /* forms */
 form {
-  @apply m-auto px-8 py-12 w-4/5 bg-white rounded-sm drop-shadow-xl max-w-[500px];
+  @apply m-auto px-8 py-12 w-4/5 bg-white rounded-sm drop-shadow-xl max-w-[600px];
 }
 
 label {
