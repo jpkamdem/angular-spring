@@ -9,19 +9,16 @@ export const routes: Routes = [
   {
     path: 'login',
     title: 'Se connecter',
-    loadComponent: () =>
-      import('./public/login/login/login').then((module) => module.Login),
+    loadComponent: () => import('./public/login/login/login').then((module) => module.Login),
   },
   {
     path: 'signup',
     title: 'Créer un compte',
-    loadComponent: () =>
-      import('./public/signup/signup/signup').then((module) => module.Signup),
+    loadComponent: () => import('./public/signup/signup/signup').then((module) => module.Signup),
   },
   {
     path: 'home',
     title: 'Accueil',
-    loadComponent: () =>
-      import('./protected/home/home/home').then((module) => module.Home),
+    loadComponent: () => import('./protected/home/home/home').then((module) => module.Home),
   },
 ];

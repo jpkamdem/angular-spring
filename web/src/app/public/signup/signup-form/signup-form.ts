@@ -1,10 +1,5 @@
 import { Component, output } from '@angular/core';
-import {
-  FormControl,
-  FormGroup,
-  ReactiveFormsModule,
-  Validators,
-} from '@angular/forms';
+import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 
 @Component({
@@ -17,11 +12,7 @@ export class SignupForm {
   signUpForm = new FormGroup({
     username: new FormControl('', {
       nonNullable: true,
-      validators: [
-        Validators.required,
-        Validators.minLength(2),
-        Validators.maxLength(100),
-      ],
+      validators: [Validators.required, Validators.minLength(2), Validators.maxLength(100)],
       updateOn: 'change',
     }),
     email: new FormControl('', {
@@ -36,11 +27,7 @@ export class SignupForm {
     }),
     password: new FormControl('', {
       nonNullable: true,
-      validators: [
-        Validators.required,
-        Validators.minLength(15),
-        Validators.maxLength(150),
-      ],
+      validators: [Validators.required, Validators.minLength(15), Validators.maxLength(150)],
       updateOn: 'change',
     }),
   });

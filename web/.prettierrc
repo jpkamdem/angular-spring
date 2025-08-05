@@ -1,4 +1,19 @@
 {
-  "parser": "angular",
-  "trailingComma": "none"
+  "printWidth": 100,
+  "singleQuote": true,
+  "semi": true,
+  "overrides": [
+    {
+      "files": "*.ts",
+      "options": {
+        "parser": "typescript"
+      }
+    },
+    {
+      "files": "*.html",
+      "options": {
+        "parser": "html"
+      }
+    }
+  ]
 }
