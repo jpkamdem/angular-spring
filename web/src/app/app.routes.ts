@@ -3,8 +3,8 @@ import { Routes } from '@angular/router';
 export const routes: Routes = [
   {
     path: '',
-    redirectTo: 'login',
-    pathMatch: 'full',
+    title: 'Accueil',
+    loadComponent: () => import('./protected/home/home/home').then((module) => module.Home),
   },
   {
     path: 'login',
